@@ -1,0 +1,7 @@
+node_modules/
+*.heapsnapshot
+*.log
+.DS_Store
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
